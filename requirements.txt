@@ -1,1 +1,9 @@
-1
+git+https://github.com/deepxfinance/deepx-python-sdk.git
+websockets
+python-socks
+eth-account
+coincurve
+eth-abi
+eth-utils
+hexbytes
+scalecodec

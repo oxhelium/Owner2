@@ -8,7 +8,7 @@ BASE_DIR = Path(__file__).resolve().parent
 LOG_FILE = BASE_DIR / "bot.log"
 CONTROL_FILE = BASE_DIR / "pair-control.json"
 SYMBOLS = ["DOGE", "SUI", "HYPE", "SOL", "BTC", "ETH", "ZEC", "GOLD"]
-DEFAULT_ENABLED = ["HYPE", "SOL"]
+DEFAULT_ENABLED = ["DOGE", "ETH", "SOL"]
 
 PAGE = b"""<!doctype html>
 <html><head><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>DeepX</title>

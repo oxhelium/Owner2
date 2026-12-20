@@ -4,7 +4,7 @@ set -u
 cd "$(dirname "$0")"
 
 export PYTHONUNBUFFERED=1
-export INITIAL_SYMBOLS="${INITIAL_SYMBOLS:-HYPE,SOL}"
+export INITIAL_SYMBOLS="${INITIAL_SYMBOLS:-DOGE,ETH,SOL}"
 
 : > bot.log
 
